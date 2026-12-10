@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101214">
+  <title>EQ Remote Services</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="EQ Remote Services home"><span class="brand-mark">EQ</span><span>Remote Services<small>CONNECTED VEHICLE CLOUD</small></span></a>
+    <div class="top-meta"><span class="connection" id="connection"><i></i> Connecting</span><span class="mock-badge">MOCK ENVIRONMENT</span><span class="avatar">RS</span></div>
+  </header>
+  <main>
+    <div class="page-heading"><div><div class="eyebrow">YOUR ELECTRIC WORLD, CONNECTED</div><h1>Fleet overview<span>.</span></h1><p>A closer connection to every journey.</p></div><div class="sync-label"><span class="sync-icon">↻</span> <span id="last-sync">Connecting to your fleet</span></div></div>
+    <div class="workspace">
+      <aside class="fleet-panel"><div class="section-heading"><h2>Your vehicles</h2><span class="count">04</span></div><div id="fleet" class="fleet-list" aria-label="Select a vehicle"><p class="loading">Loading your fleet…</p></div><div class="fleet-note"><span class="tiny-dot"></span> All vehicles · Mercedes-Benz EQ</div></aside>
+      <section class="detail-panel" aria-label="Selected vehicle details"><div id="detail"><div class="loading">Establishing a secure connection…</div></div></section>
+    </div>
+    <footer><span><span class="footer-mark">EQ</span> Electric intelligence. Seamlessly connected.</span><span>Demo service <span class="footer-dot">·</span> In-memory data resets on restart</span></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
